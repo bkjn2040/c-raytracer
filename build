@@ -1,0 +1,5 @@
+#!/bin/sh
+
+gcc main.c -lm -o out/main
+./out/main
+feh ./out/image.ppm
